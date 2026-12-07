@@ -1,5 +1,5 @@
 {
-  "startTime": "2026-12-07T03:01:36.567Z",
+  "startTime": "2026-12-07T14:45:36.128Z",
   "strategy": "separated-endpoints",
   "updated": [
     "tom",
@@ -11,18 +11,33 @@
   "details": {
     "tom": {
       "success": true,
-      "matchCount": 187,
-      "source": "worker-combined"
+      "restored": true,
+      "source": "backup",
+      "recoveryDetails": {
+        "recovered": true,
+        "backupFile": "tom-data-1796654736283.json",
+        "timestamp": "2026-12-07T14:45:39.578Z"
+      }
     },
     "sarah": {
       "success": true,
-      "matchCount": 206,
-      "source": "worker-combined"
+      "restored": true,
+      "source": "backup",
+      "recoveryDetails": {
+        "recovered": true,
+        "backupFile": "sarah-data-1796654740081.json",
+        "timestamp": "2026-12-07T14:45:44.161Z"
+      }
     },
     "wendy": {
       "success": true,
-      "matchCount": 1727,
-      "source": "worker-combined"
+      "restored": true,
+      "source": "backup",
+      "recoveryDetails": {
+        "recovered": true,
+        "backupFile": "wendy-data-1796654744687.json",
+        "timestamp": "2026-12-07T14:46:19.296Z"
+      }
     }
   },
   "circuitBreakers": {
@@ -44,10 +59,10 @@
   },
   "integrity": {
     "totalAttempted": 3,
-    "successful": 3,
+    "successful": 0,
     "failed": 0,
-    "recovered": 0
+    "recovered": 3
   },
-  "endTime": "2026-12-07T03:01:37.692Z",
-  "duration": 1125
+  "endTime": "2026-12-07T14:46:19.797Z",
+  "duration": 43669
 }
